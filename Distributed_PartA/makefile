@@ -1,2 +1,2 @@
 main: main.cpp
-	g++ -std=c++17 -fopenmp -o main main.cpp
+	mpic++ -std=c++17 -o main main.cpp
